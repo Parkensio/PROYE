@@ -1,0 +1,355 @@
+
+FECHA_GENERACION   
+-------------------
+12/11/2025 21:53:14
+
+
+Tabla
+--------------------------------------------------------------------------------------------------------------------------------
+Columna
+--------------------------------------------------------------------------------------------------------------------------------
+Tipo de Dato                                                                                                                       Longitud Pe R
+-------------------------------------------------------------------------------------------------------------------------------- ---------- -- -
+CALIFICACIONES                                                                                                                   
+CALIFICACION_ID                                                                                                                  
+NUMBER                                                                                                                                   22 No P
+
+CALIFICACIONES                                                                                                                   
+INSCRIPCION_ID                                                                                                                   
+NUMBER                                                                                                                                   22 Sí R
+
+CALIFICACIONES                                                                                                                   
+EVALUACION_ID                                                                                                                    
+NUMBER                                                                                                                                   22 Sí R
+
+CALIFICACIONES                                                                                                                   
+PUNTUACION_OBTENIDA                                                                                                              
+NUMBER                                                                                                                                   22 Sí  
+
+CALIFICACIONES                                                                                                                   
+FECHA                                                                                                                            
+DATE                                                                                                                                      7 Sí  
+
+CATEGORIAS                                                                                                                       
+CATEGORIA_ID                                                                                                                     
+NUMBER                                                                                                                                   22 No P
+
+CATEGORIAS                                                                                                                       
+NOMBRE                                                                                                                           
+VARCHAR2                                                                                                                                100 No  
+
+CATEGORIAS                                                                                                                       
+DESCRIPCION                                                                                                                      
+CLOB                                                                                                                                   4000 Sí  
+
+CERTIFICACIONES                                                                                                                  
+CERTIFICACION_ID                                                                                                                 
+NUMBER                                                                                                                                   22 No P
+
+CERTIFICACIONES                                                                                                                  
+INSCRIPCION_ID                                                                                                                   
+NUMBER                                                                                                                                   22 Sí R
+
+CERTIFICACIONES                                                                                                                  
+FECHA_EMISION                                                                                                                    
+DATE                                                                                                                                      7 Sí  
+
+CERTIFICACIONES                                                                                                                  
+NOMBRE_CERTIFICACION                                                                                                             
+VARCHAR2                                                                                                                                150 Sí  
+
+COMENTARIOS                                                                                                                      
+COMENTARIO_ID                                                                                                                    
+NUMBER                                                                                                                                   22 No P
+
+COMENTARIOS                                                                                                                      
+CURSO_ID                                                                                                                         
+NUMBER                                                                                                                                   22 Sí R
+
+COMENTARIOS                                                                                                                      
+ESTUDIANTE_ID                                                                                                                    
+NUMBER                                                                                                                                   22 Sí R
+
+COMENTARIOS                                                                                                                      
+COMENTARIO                                                                                                                       
+CLOB                                                                                                                                   4000 Sí  
+
+COMENTARIOS                                                                                                                      
+FECHA                                                                                                                            
+DATE                                                                                                                                      7 Sí  
+
+CURSOS                                                                                                                           
+CURSO_ID                                                                                                                         
+NUMBER                                                                                                                                   22 No P
+
+CURSOS                                                                                                                           
+NOMBRE                                                                                                                           
+VARCHAR2                                                                                                                                150 No  
+
+CURSOS                                                                                                                           
+DESCRIPCION                                                                                                                      
+CLOB                                                                                                                                   4000 Sí  
+
+CURSOS                                                                                                                           
+PRECIO                                                                                                                           
+NUMBER                                                                                                                                   22 Sí  
+
+CURSOS                                                                                                                           
+INSTRUCTOR_ID                                                                                                                    
+NUMBER                                                                                                                                   22 Sí R
+
+CURSOS                                                                                                                           
+CATEGORIA_ID                                                                                                                     
+NUMBER                                                                                                                                   22 Sí R
+
+CURSOS                                                                                                                           
+DURACION                                                                                                                         
+VARCHAR2                                                                                                                                 50 Sí  
+
+ESTUDIANTES                                                                                                                      
+ESTUDIANTE_ID                                                                                                                    
+NUMBER                                                                                                                                   22 No P
+
+ESTUDIANTES                                                                                                                      
+NOMBRE                                                                                                                           
+VARCHAR2                                                                                                                                100 No  
+
+ESTUDIANTES                                                                                                                      
+APELLIDO                                                                                                                         
+VARCHAR2                                                                                                                                100 Sí  
+
+ESTUDIANTES                                                                                                                      
+EMAIL                                                                                                                            
+VARCHAR2                                                                                                                                150 No U
+
+ESTUDIANTES                                                                                                                      
+TELEFONO                                                                                                                         
+VARCHAR2                                                                                                                                 20 Sí  
+
+ESTUDIANTES                                                                                                                      
+DIRECCION                                                                                                                        
+VARCHAR2                                                                                                                                200 Sí  
+
+EVALUACIONES                                                                                                                     
+EVALUACION_ID                                                                                                                    
+NUMBER                                                                                                                                   22 No P
+
+EVALUACIONES                                                                                                                     
+CURSO_ID                                                                                                                         
+NUMBER                                                                                                                                   22 Sí R
+
+EVALUACIONES                                                                                                                     
+TIPO                                                                                                                             
+VARCHAR2                                                                                                                                 50 Sí  
+
+EVALUACIONES                                                                                                                     
+PUNTUACION_MAXIMA                                                                                                                
+NUMBER                                                                                                                                   22 Sí  
+
+EVALUACIONES                                                                                                                     
+FECHA                                                                                                                            
+DATE                                                                                                                                      7 Sí  
+
+INSCRIPCIONES                                                                                                                    
+INSCRIPCION_ID                                                                                                                   
+NUMBER                                                                                                                                   22 No P
+
+INSCRIPCIONES                                                                                                                    
+ESTUDIANTE_ID                                                                                                                    
+NUMBER                                                                                                                                   22 Sí R
+
+INSCRIPCIONES                                                                                                                    
+CURSO_ID                                                                                                                         
+NUMBER                                                                                                                                   22 Sí R
+
+INSCRIPCIONES                                                                                                                    
+FECHA_INSCRIPCION                                                                                                                
+DATE                                                                                                                                      7 Sí  
+
+INSCRIPCIONES                                                                                                                    
+ESTADO                                                                                                                           
+VARCHAR2                                                                                                                                 50 Sí  
+
+INSTRUCTORES                                                                                                                     
+INSTRUCTOR_ID                                                                                                                    
+NUMBER                                                                                                                                   22 No P
+
+INSTRUCTORES                                                                                                                     
+NOMBRE                                                                                                                           
+VARCHAR2                                                                                                                                100 No  
+
+INSTRUCTORES                                                                                                                     
+APELLIDO                                                                                                                         
+VARCHAR2                                                                                                                                100 Sí  
+
+INSTRUCTORES                                                                                                                     
+EMAIL                                                                                                                            
+VARCHAR2                                                                                                                                150 No U
+
+INSTRUCTORES                                                                                                                     
+TELEFONO                                                                                                                         
+VARCHAR2                                                                                                                                 20 Sí  
+
+INSTRUCTORES                                                                                                                     
+BIOGRAFIA                                                                                                                        
+CLOB                                                                                                                                   4000 Sí  
+
+VW_CALIFICACIONES_CURSO                                                                                                          
+ESTUDIANTE                                                                                                                       
+VARCHAR2                                                                                                                                100 No  
+
+VW_CALIFICACIONES_CURSO                                                                                                          
+PUNTUACION_OBTENIDA                                                                                                              
+NUMBER                                                                                                                                   22 Sí  
+
+VW_CALIFICACIONES_CURSO                                                                                                          
+CURSO                                                                                                                            
+VARCHAR2                                                                                                                                150 No  
+
+VW_CERTIFICACIONES                                                                                                               
+NOMBRE_CERTIFICACION                                                                                                             
+VARCHAR2                                                                                                                                150 Sí  
+
+VW_CERTIFICACIONES                                                                                                               
+ESTUDIANTE                                                                                                                       
+VARCHAR2                                                                                                                                100 No  
+
+VW_CERTIFICACIONES                                                                                                               
+CURSO                                                                                                                            
+VARCHAR2                                                                                                                                150 No  
+
+VW_COMENTARIOS_CURSO                                                                                                             
+CURSO                                                                                                                            
+VARCHAR2                                                                                                                                150 No  
+
+VW_COMENTARIOS_CURSO                                                                                                             
+ESTUDIANTE                                                                                                                       
+VARCHAR2                                                                                                                                100 No  
+
+VW_COMENTARIOS_CURSO                                                                                                             
+COMENTARIO                                                                                                                       
+CLOB                                                                                                                                   4000 Sí  
+
+VW_CURSOS_DETALLE                                                                                                                
+CURSO_ID                                                                                                                         
+NUMBER                                                                                                                                   22 No  
+
+VW_CURSOS_DETALLE                                                                                                                
+CURSO                                                                                                                            
+VARCHAR2                                                                                                                                150 No  
+
+VW_CURSOS_DETALLE                                                                                                                
+CATEGORIA                                                                                                                        
+VARCHAR2                                                                                                                                100 No  
+
+VW_CURSOS_DETALLE                                                                                                                
+INSTRUCTOR                                                                                                                       
+VARCHAR2                                                                                                                                100 No  
+
+VW_ESTUDIANTES_INSCRITOS                                                                                                         
+NOMBRE                                                                                                                           
+VARCHAR2                                                                                                                                100 No  
+
+VW_ESTUDIANTES_INSCRITOS                                                                                                         
+APELLIDO                                                                                                                         
+VARCHAR2                                                                                                                                100 Sí  
+
+VW_ESTUDIANTES_INSCRITOS                                                                                                         
+CURSO_ID                                                                                                                         
+NUMBER                                                                                                                                   22 Sí  
+
+VW_ESTUDIANTES_INSCRITOS                                                                                                         
+ESTADO                                                                                                                           
+VARCHAR2                                                                                                                                 50 Sí  
+
+
+63 filas seleccionadas. 
+
+
+Vista
+--------------------------------------------------------------------------------------------------------------------------------
+Definicion SQL                                                                  
+--------------------------------------------------------------------------------
+VW_CALIFICACIONES_CURSO                                                                                                          
+SELECT e.nombre AS estudiante, c.puntuacion_obtenida, cu.nombre AS curso        
+FROM Ca                                                                         
+
+VW_CERTIFICACIONES                                                                                                               
+SELECT c.nombre_certificacion, e.nombre AS estudiante, cu.nombre AS curso       
+FROM C                                                                          
+
+VW_COMENTARIOS_CURSO                                                                                                             
+SELECT cu.nombre AS curso, e.nombre AS estudiante, c.comentario                 
+FROM Comentarios                                                                
+
+VW_CURSOS_DETALLE                                                                                                                
+SELECT c.curso_id, c.nombre AS curso, cat.nombre AS categoria, i.nombre AS instr
+
+VW_ESTUDIANTES_INSCRITOS                                                                                                         
+SELECT e.nombre, e.apellido, i.curso_id, i.estado                               
+FROM Estudiantes e                                                              
+JOIN Inscri                                                                     
+
+
+
+Procedimiento                                                                                                                    Fecha   
+-------------------------------------------------------------------------------------------------------------------------------- --------
+CUR_CERTIFICACIONES                                                                                                              12/11/25
+CUR_COMENTARIOS                                                                                                                  12/11/25
+CUR_CURSOS                                                                                                                       12/11/25
+CUR_ESTUDIANTES                                                                                                                  12/11/25
+CUR_EVALUACIONES                                                                                                                 12/11/25
+CUR_INSCRIPCIONES                                                                                                                12/11/25
+CUR_INSTRUCTORES                                                                                                                 12/11/25
+SP_ACTUALIZAR_TELEFONO                                                                                                           12/11/25
+SP_CERTIFICACIONES_HOY                                                                                                           12/11/25
+SP_COMENTAR_CURSO                                                                                                                12/11/25
+SP_CONTAR_CURSOS                                                                                                                 12/11/25
+SP_CURSOS_LARGOS                                                                                                                 12/11/25
+SP_CURSOS_POR_CATEGORIA                                                                                                          12/11/25
+SP_DELETE_CALIFICACION                                                                                                           12/11/25
+SP_DELETE_CATEGORIA                                                                                                              12/11/25
+SP_DELETE_CERTIFICACION                                                                                                          12/11/25
+SP_DELETE_COMENTARIO                                                                                                             12/11/25
+SP_DELETE_CURSO                                                                                                                  12/11/25
+SP_DELETE_ESTUDIANTE                                                                                                             12/11/25
+SP_DELETE_EVALUACION                                                                                                             12/11/25
+SP_DELETE_INSCRIPCION                                                                                                            12/11/25
+SP_DELETE_INSTRUCTOR                                                                                                             12/11/25
+SP_ELIMINAR_CALIFICACIONES_INSCRIPCION                                                                                           12/11/25
+SP_ELIMINAR_INSCRIPCIONES_INACTIVAS                                                                                              12/11/25
+SP_ESTUDIANTES_POR_CURSO                                                                                                         12/11/25
+SP_ESTUDIANTES_SIN_CERTIFICACION                                                                                                 12/11/25
+SP_FINALIZAR_INSCRIPCION                                                                                                         12/11/25
+SP_GET_CALIFICACIONES                                                                                                            12/11/25
+SP_GET_CATEGORIAS                                                                                                                12/11/25
+SP_GET_CERTIFICACIONES                                                                                                           12/11/25
+SP_GET_COMENTARIOS                                                                                                               12/11/25
+SP_GET_CURSOS                                                                                                                    12/11/25
+SP_GET_ESTUDIANTES                                                                                                               12/11/25
+SP_GET_EVALUACIONES                                                                                                              12/11/25
+SP_GET_INSCRIPCIONES                                                                                                             12/11/25
+SP_GET_INSTRUCTORES                                                                                                              12/11/25
+SP_INSERT_CALIFICACION                                                                                                           12/11/25
+SP_INSERT_CATEGORIA                                                                                                              12/11/25
+SP_INSERT_CERTIFICACION                                                                                                          12/11/25
+SP_INSERT_COMENTARIO                                                                                                             12/11/25
+SP_INSERT_CURSO                                                                                                                  12/11/25
+SP_INSERT_ESTUDIANTE                                                                                                             12/11/25
+SP_INSERT_EVALUACION                                                                                                             12/11/25
+SP_INSERT_INSCRIPCION                                                                                                            12/11/25
+SP_INSERT_INSTRUCTOR                                                                                                             12/11/25
+SP_PROMEDIO_CURSO                                                                                                                12/11/25
+SP_REGISTRAR_CALIFICACION_SEGURA                                                                                                 12/11/25
+SP_UPDATE_CALIFICACION                                                                                                           12/11/25
+SP_UPDATE_CATEGORIA                                                                                                              12/11/25
+SP_UPDATE_CERTIFICACION                                                                                                          12/11/25
+SP_UPDATE_COMENTARIO                                                                                                             12/11/25
+SP_UPDATE_CURSO                                                                                                                  12/11/25
+SP_UPDATE_ESTUDIANTE                                                                                                             12/11/25
+SP_UPDATE_EVALUACION                                                                                                             12/11/25
+SP_UPDATE_INSCRIPCION                                                                                                            12/11/25
+SP_UPDATE_INSTRUCTOR                                                                                                             12/11/25
+
+56 filas seleccionadas. 
+
